@@ -1,11 +1,11 @@
 cask "cc-hub" do
-  version "0.2.8"
-  sha256 "b796a2c894652b16f1085c43d923984cb15af4cfeeff6b9e58319168299096ec"
+  version "0.2.9"
+  sha256 "0424955f911380d185ca5fb73ff94e22d4d7cffbf4de7c93aa1207743c66deab"
 
-  url "https://github.com/yanoryuu/cc-hub-mac/releases/download/mac-v#{version}/CC-Hub-#{version}-arm64.dmg"
+  url "https://github.com/yanoryuu/cc-hub/releases/download/mac-v#{version}/CC-Hub-#{version}-arm64.dmg"
   name "CC Hub"
   desc "Hub for running and watching many Claude Code sessions"
-  homepage "https://github.com/yanoryuu/cc-hub-mac"
+  homepage "https://github.com/yanoryuu/cc-hub"
 
   depends_on arch: :arm64
   depends_on :macos
